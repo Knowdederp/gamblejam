@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ba2ej2xh27st3"]
+
+[ext_resource type="Texture2D" uid="uid://moecik6cy0g2" path="res://images.jpg" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1212917966]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1733143209]
+position = Vector2(576, 324.00003)
+scale = Vector2(2.190114, 2.1891892)
+texture = ExtResource("1_wtcfe")
