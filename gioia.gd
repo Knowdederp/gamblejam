@@ -1,7 +1,9 @@
 extends CharacterBody2D
-
+class_name gioia
 
 const SPEED = 300.0
+const ACCEL = 30
+const FRIZ = 70
 const JUMP_VELOCITY = -400.0
 
 @onready var anim = $AnimatedSprite2D
@@ -24,7 +26,7 @@ func _physics_process(delta: float) -> void:
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction := Input.get_axis("sinistra", "destra")
 	if direction:
-		velocity.x = direction * SPEED
+		velocity.x = move_toward(velocity.x, direction * SPEED, ACCEL)
 		if is_on_floor():
 			if not atterra:
 				anim.play("cammina")
@@ -32,7 +34,7 @@ func _physics_process(delta: float) -> void:
 			anim.play("salta")
 		anim.flip_h = direction < 0
 	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
+		velocity.x = move_toward(velocity.x, 0, FRIZ)
 		if is_on_floor():
 			if not atterra:
 				anim.play("fermo")

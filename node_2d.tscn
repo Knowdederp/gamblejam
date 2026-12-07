@@ -322,4 +322,10 @@ scale = Vector2(0.5003932, 0.49814817)
 texture = ExtResource("4_q6r6c")
 
 [node name="cappello_giallo" parent="." unique_id=1146959627 instance=ExtResource("6_kdubu")]
-position = Vector2(263, 334)
+position = Vector2(267, 374)
+
+[node name="cappello_giallo2" parent="." unique_id=1462348767 instance=ExtResource("6_kdubu")]
+position = Vector2(435, 377)
+
+[node name="cappello_giallo3" parent="." unique_id=2006095106 instance=ExtResource("6_kdubu")]
+position = Vector2(607, 377)
