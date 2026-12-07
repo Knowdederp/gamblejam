@@ -1,6 +1,11 @@
 extends CanvasLayer
 #ao ma se ti ho detto che cè un nodo fatto apposta per questo
 #usalo, che cazzo metti 11 quadrati? 😂😂😂
+#era per l'aura ok 🤫🤫🤫
+
+@onready var gioiapos = get_parent().get_node("CharacterBody2D")
+@onready var barra = $progresso/ProgressBar
+var posfinale = 1000.0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -9,4 +14,5 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	var testo = (gioiapos.position.x * 11.0) / posfinale
+	barra.value = clamp(round(testo), 1, 10)
