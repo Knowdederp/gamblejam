@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://cycvkc6s3vpwi"]
+
+[ext_resource type="Texture2D" uid="uid://c7x86yy66phlp" path="res://turco/0001.png" id="1_7jpng"]
+[ext_resource type="Texture2D" uid="uid://cssuchome7bpl" path="res://turco/0002.png" id="2_qji10"]
+[ext_resource type="Texture2D" uid="uid://bkiug0npw5clv" path="res://turco/0003.png" id="3_ar3w8"]
+[ext_resource type="Texture2D" uid="uid://bd4ve0m6dt60x" path="res://turco/0004.png" id="4_ya1q5"]
+[ext_resource type="Texture2D" uid="uid://ki5pgkblqm1f" path="res://turco/0005.png" id="5_051q5"]
+[ext_resource type="Texture2D" uid="uid://domynp10mrdug" path="res://turco/0006.png" id="6_qttdk"]
+[ext_resource type="Texture2D" uid="uid://b75h3sj5qqf76" path="res://turco/0007.png" id="7_0iexf"]
+[ext_resource type="Texture2D" uid="uid://dbg1nvtvds2kw" path="res://turco/0008.png" id="8_k8y5y"]
+[ext_resource type="Texture2D" uid="uid://b3h7rp8c21hee" path="res://turco/0009.png" id="9_jcl2j"]
+[ext_resource type="Texture2D" uid="uid://dtunj2y65ahcp" path="res://turco/0010.png" id="10_wg82k"]
+[ext_resource type="Texture2D" uid="uid://dd8gqyr7cark" path="res://turco/0011.png" id="11_btabt"]
+[ext_resource type="Texture2D" uid="uid://dv1qol432rfgj" path="res://turco/0012.png" id="12_5pmg2"]
+[ext_resource type="Texture2D" uid="uid://biig47fkik2vh" path="res://turco/0013.png" id="13_f54uf"]
+[ext_resource type="Texture2D" uid="uid://c7ohxrlykexsn" path="res://turco/0014.png" id="14_vulad"]
+[ext_resource type="Texture2D" uid="uid://dtnwxpelcn4t1" path="res://turco/0015.png" id="15_c6uij"]
+[ext_resource type="Texture2D" uid="uid://bluu4621wrru7" path="res://turco/0016.png" id="16_w0avg"]
+[ext_resource type="Texture2D" uid="uid://dmtok6b8fbaty" path="res://turco/0017.png" id="17_hm0vg"]
+[ext_resource type="Texture2D" uid="uid://bk75tejunuwjt" path="res://turco/0018.png" id="18_lgd4p"]
+[ext_resource type="Texture2D" uid="uid://dckv0o7rjpa25" path="res://turco/0019.png" id="19_l8e3u"]
+[ext_resource type="Texture2D" uid="uid://wry0ec128c5s" path="res://turco/0020.png" id="20_kcmis"]
+[ext_resource type="Texture2D" uid="uid://blv01670q36eo" path="res://turco/0021.png" id="21_se4qt"]
+[ext_resource type="Texture2D" uid="uid://cq15wok87hoje" path="res://turco/0022.png" id="22_jqo0n"]
+[ext_resource type="Texture2D" uid="uid://cxdfcn0qhk068" path="res://turco/0023.png" id="23_uf7kh"]
+[ext_resource type="Texture2D" uid="uid://bw7wulemcurrh" path="res://turco/0024.png" id="24_55g61"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmmqq"]
+size = Vector2(465, 971)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rvmar"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7jpng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qji10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ar3w8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ya1q5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_051q5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_qttdk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0iexf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k8y5y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jcl2j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wg82k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_btabt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_5pmg2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_f54uf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_vulad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_c6uij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_w0avg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_hm0vg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_lgd4p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_l8e3u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_kcmis")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_se4qt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_jqo0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_uf7kh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_55g61")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 24.0
+}]
+
+[node name="turco" type="CharacterBody2D" unique_id=1651541680]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1233863770]
+position = Vector2(-1.5, 1.5)
+shape = SubResource("RectangleShape2D_mmmqq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1372682268]
+sprite_frames = SubResource("SpriteFrames_rvmar")
+frame_progress = 0.47695577
