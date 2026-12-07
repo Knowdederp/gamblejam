@@ -25,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://cq15wok87hoje" path="res://turco/0022.png" id="22_jqo0n"]
 [ext_resource type="Texture2D" uid="uid://cxdfcn0qhk068" path="res://turco/0023.png" id="23_uf7kh"]
 [ext_resource type="Texture2D" uid="uid://bw7wulemcurrh" path="res://turco/0024.png" id="24_55g61"]
+[ext_resource type="Texture2D" uid="uid://dp1fx7fuobxyl" path="res://mura_turco.png" id="26_ar3w8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rvmar"]
 animations = [{
@@ -110,10 +111,13 @@ animations = [{
 size = Vector2(1481.4813, 620.5464)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mmmqq"]
-radius = 2119.342
+radius = 1360.004
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mmmqq"]
 size = Vector2(455, 611)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t25kc"]
+size = Vector2(356.66663, 786.6667)
 
 [node name="turco" type="CharacterBody2D" unique_id=1651541680]
 scale = Vector2(0.3, 0.3)
@@ -145,6 +149,17 @@ debug_color = Color(0, 0.6, 0.69803923, 0)
 position = Vector2(-0.49999848, 0.1000213)
 scale = Vector2(0.3, 0.3)
 shape = SubResource("RectangleShape2D_mmmqq")
+
+[node name="muro" type="StaticBody2D" parent="." unique_id=309087560]
+top_level = true
+
+[node name="MuraTurco" type="Sprite2D" parent="muro" unique_id=1948935596]
+position = Vector2(678, 79)
+texture = ExtResource("26_ar3w8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="muro" unique_id=904145690]
+position = Vector2(666.00006, -4)
+shape = SubResource("RectangleShape2D_t25kc")
 
 [connection signal="body_entered" from="hurt" to="." method="_on_hurt_body_entered"]
 [connection signal="body_entered" from="vision" to="." method="_on_vision_body_entered"]

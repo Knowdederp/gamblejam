@@ -329,11 +329,94 @@ scale = Vector2(0.5003932, 0.49814817)
 texture = ExtResource("4_q6r6c")
 
 [node name="turco" parent="." unique_id=1651541680 instance=ExtResource("7_d21ai")]
-position = Vector2(348, 322)
+position = Vector2(3000, 163)
 scale = Vector2(1, 1)
 
 [node name="turco2" parent="." unique_id=432141205 instance=ExtResource("7_d21ai")]
+position = Vector2(13000, 140)
 scale = Vector2(1, 1)
 
 [node name="turco3" parent="." unique_id=99586426 instance=ExtResource("7_d21ai")]
+position = Vector2(7967, 178)
 scale = Vector2(1, 1)
+
+[node name="Inizio3" type="Sprite2D" parent="." unique_id=1039829436]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(15816, 650)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Inizio4" type="Sprite2D" parent="." unique_id=1315256555]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(15816, -429)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Portone2" type="Sprite2D" parent="." unique_id=915763163]
+z_index = -10
+position = Vector2(15816, 111)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_q6r6c")
+
+[node name="Inizio5" type="Sprite2D" parent="." unique_id=952323233]
+modulate = Color(1, 1, 0, 1)
+z_index = -10
+position = Vector2(16776, 650)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Inizio6" type="Sprite2D" parent="." unique_id=675349778]
+modulate = Color(1, 1, 0, 1)
+z_index = -10
+position = Vector2(16776, -429)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Portone3" type="Sprite2D" parent="." unique_id=1822626901]
+modulate = Color(1, 1, 0, 1)
+z_index = -10
+position = Vector2(16776, 111)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_q6r6c")
+
+[node name="Inizio7" type="Sprite2D" parent="." unique_id=1028806325]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(15816, 650)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Inizio8" type="Sprite2D" parent="." unique_id=428666569]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(15816, -429)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Portone4" type="Sprite2D" parent="." unique_id=1537161190]
+z_index = -10
+position = Vector2(15816, 111)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_q6r6c")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=223532054]
+offset_left = 15336.0
+offset_top = -699.0
+offset_right = 16296.0
+offset_bottom = -159.0
+theme_override_font_sizes/normal_font_size = 240
+text = "EXIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1821245026]
+offset_left = 16296.0
+offset_top = -699.0
+offset_right = 17256.0
+offset_bottom = -159.0
+theme_override_font_sizes/normal_font_size = 240
+text = "AGAIN?"
+horizontal_alignment = 1
+vertical_alignment = 1
