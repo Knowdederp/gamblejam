@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://4qq2u0j6r2c4"]
+
+[ext_resource type="Texture2D" uid="uid://ya7r7orlai5s" path="res://Untitled.png" id="1_c24ra"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_khion"]
+size = Vector2(868.5, 987)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=586872417]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1357663948]
+shape = SubResource("RectangleShape2D_khion")
+
+[node name="slot" type="Sprite2D" parent="." unique_id=1714937964]
+texture = ExtResource("1_c24ra")
