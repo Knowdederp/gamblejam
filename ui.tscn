@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://xinuk8u2i6hr"]
 
+[ext_resource type="Script" uid="uid://boiy5due7yr0b" path="res://ui.gd" id="1_fyqef"]
+
 [node name="CanvasLayer" type="CanvasLayer" unique_id=710602906]
+script = ExtResource("1_fyqef")
 
 [node name="Control" type="Control" parent="." unique_id=2053086776]
 layout_mode = 3
@@ -34,68 +37,26 @@ offset_top = 6.0
 offset_right = 352.0
 offset_bottom = 58.0
 
-[node name="HBoxContainer" type="HBoxContainer" parent="vita/Panel" unique_id=1982234212]
-layout_mode = 1
+[node name="ProgressBar" type="ProgressBar" parent="vita/Panel" unique_id=873945855]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 378.0
+offset_bottom = 50.0
+theme_override_constants/outline_size = 0
+max_value = 11.0
+step = 1.0
+value = 10.0
+show_percentage = false
+
+[node name="RichTextLabel" type="RichTextLabel" parent="vita" unique_id=1308119076]
+layout_mode = 0
 offset_left = 6.0
 offset_top = 6.0
-offset_right = 376.0
-offset_bottom = 46.0
-theme_override_constants/separation = 4
-
-[node name="ColorRect" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=2053260570]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect2" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=394612284]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect3" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=204995524]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect4" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=689991349]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect5" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=1188470638]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect6" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=1205093505]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect7" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=284731908]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect8" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=1539152273]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect9" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=1294833775]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect10" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=1545029394]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.6481, 0.21966997, 0.69553673, 1)
-
-[node name="ColorRect11" type="ColorRect" parent="vita/Panel/HBoxContainer" unique_id=1859786893]
-custom_minimum_size = Vector2(30, 30)
-layout_mode = 2
-color = Color(0.64705884, 0.21960784, 0.69411767, 1)
+offset_right = 352.0
+offset_bottom = 58.0
+bbcode_enabled = true
+horizontal_alignment = 1
 
 [node name="progresso" type="Control" parent="." unique_id=1287227253]
 layout_mode = 3
