@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://gal0lguiqima"]
+
+[ext_resource type="PackedScene" uid="uid://dycy6yorqrlvx" path="res://gioia.tscn" id="1_37kl0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bekt7"]
+size = Vector2(1000, 40)
+
+[node name="Node2D" type="Node2D" unique_id=493834218]
+
+[node name="CharacterBody2D" parent="." unique_id=1107875232 instance=ExtResource("1_37kl0")]
+position = Vector2(200, 300)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1189760001]
+position = Vector2(200, 500)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=981305819]
+shape = SubResource("RectangleShape2D_bekt7")
