@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://ba2ej2xh27st3"]
 
 [ext_resource type="Texture2D" uid="uid://moecik6cy0g2" path="res://images.jpg" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://dcie2jtn1q5xl" path="res://portone.png" id="4_q6r6c"]
+[ext_resource type="Texture2D" uid="uid://com6xqimm3l6o" path="res://inizio.png" id="5_kdubu"]
 [ext_resource type="Texture2D" uid="uid://dky04fcyyqep4" path="res://muro.png" id="392_c5vm0"]
 [ext_resource type="PackedScene" uid="uid://dycy6yorqrlvx" path="res://gioia.tscn" id="393_nk8lq"]
 
@@ -292,3 +294,28 @@ position = Vector2(14856, -429)
 texture = ExtResource("392_c5vm0")
 
 [node name="CharacterBody2D2" parent="." unique_id=1107875232 instance=ExtResource("393_nk8lq")]
+position = Vector2(-480, 275)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D2" unique_id=800530566]
+limit_left = -950
+limit_bottom = 400
+
+[node name="Inizio" type="Sprite2D" parent="." unique_id=2086585687]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(-480, 650)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Inizio2" type="Sprite2D" parent="." unique_id=1256113394]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(-480, -429)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Portone" type="Sprite2D" parent="." unique_id=100297617]
+z_index = -10
+position = Vector2(-480.3775, 110.000015)
+scale = Vector2(0.5003932, 0.49814817)
+texture = ExtResource("4_q6r6c")

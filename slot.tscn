@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://4qq2u0j6r2c4"]
 
-[ext_resource type="Texture2D" uid="uid://ya7r7orlai5s" path="res://Untitled.png" id="1_c24ra"]
+[ext_resource type="Texture2D" uid="uid://ya7r7orlai5s" path="res://slot.png" id="1_c24ra"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_khion"]
 size = Vector2(868.5, 987)

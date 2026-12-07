@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ya7r7orlai5s"
-path="res://.godot/imported/Untitled.png-30da513a925d9064453decddf41ecbd4.ctex"
+uid="uid://com6xqimm3l6o"
+path="res://.godot/imported/inizio.png-16b666eb4d825e075007ceef84ab811b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Untitled.png"
-dest_files=["res://.godot/imported/Untitled.png-30da513a925d9064453decddf41ecbd4.ctex"]
+source_file="res://inizio.png"
+dest_files=["res://.godot/imported/inizio.png-16b666eb4d825e075007ceef84ab811b.ctex"]
 
 [params]
 
