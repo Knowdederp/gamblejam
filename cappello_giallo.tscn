@@ -107,11 +107,8 @@ animations = [{
 }],
 "loop": 1,
 "name": &"default",
-"speed": 48.0
+"speed": 24.0
 }]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_rvmar"]
-size = Vector2(40.5, 20)
 
 [node name="cappello_giallo" type="Area2D" unique_id=1146959627]
 scale = Vector2(2, 2)
@@ -126,17 +123,10 @@ position = Vector2(-6.67572e-06, 0.50000334)
 scale = Vector2(0.083333336, 0.093518525)
 sprite_frames = SubResource("SpriteFrames_rvmar")
 autoplay = "default"
-frame_progress = 0.80514777
-
-[node name="hurt" type="Area2D" parent="." unique_id=1786353706]
-
-[node name="hurtbox" type="CollisionShape2D" parent="hurt" unique_id=267107752]
-position = Vector2(-0.25, -24)
-shape = SubResource("RectangleShape2D_rvmar")
+frame_progress = 0.5856279
 
 [node name="squash" type="AudioStreamPlayer" parent="." unique_id=654855382]
 stream = ExtResource("26_f0vy2")
 pitch_scale = 0.7
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
-[connection signal="body_entered" from="hurt" to="." method="_on_hurt_body_entered"]

@@ -22,9 +22,3 @@ func _on_hurt_body_entered(body: Node2D) -> void:
 			position.y += 1
 		await get_tree().create_timer(0.5).timeout
 		queue_free()
-
-
-func _on_body_entered(body: Node2D) -> void:
-	if body is gioia:
-		g.vita -= 1
-		body.position.y = 0

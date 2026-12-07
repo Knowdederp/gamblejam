@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cycvkc6s3vpwi"]
 
 [ext_resource type="Texture2D" uid="uid://c7x86yy66phlp" path="res://turco/0001.png" id="1_7jpng"]
+[ext_resource type="Script" uid="uid://dbb3kh63rmf2g" path="res://turco.gd" id="1_qji10"]
 [ext_resource type="Texture2D" uid="uid://cssuchome7bpl" path="res://turco/0002.png" id="2_qji10"]
 [ext_resource type="Texture2D" uid="uid://bkiug0npw5clv" path="res://turco/0003.png" id="3_ar3w8"]
 [ext_resource type="Texture2D" uid="uid://bd4ve0m6dt60x" path="res://turco/0004.png" id="4_ya1q5"]
@@ -24,9 +25,6 @@
 [ext_resource type="Texture2D" uid="uid://cq15wok87hoje" path="res://turco/0022.png" id="22_jqo0n"]
 [ext_resource type="Texture2D" uid="uid://cxdfcn0qhk068" path="res://turco/0023.png" id="23_uf7kh"]
 [ext_resource type="Texture2D" uid="uid://bw7wulemcurrh" path="res://turco/0024.png" id="24_55g61"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmmqq"]
-size = Vector2(465, 971)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rvmar"]
 animations = [{
@@ -108,12 +106,45 @@ animations = [{
 "speed": 24.0
 }]
 
-[node name="turco" type="CharacterBody2D" unique_id=1651541680]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rvmar"]
+size = Vector2(1481.4813, 620.5464)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1233863770]
-position = Vector2(-1.5, 1.5)
-shape = SubResource("RectangleShape2D_mmmqq")
+[sub_resource type="CircleShape2D" id="CircleShape2D_mmmqq"]
+radius = 2119.342
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmmqq"]
+size = Vector2(455, 611)
+
+[node name="turco" type="CharacterBody2D" unique_id=1651541680]
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_qji10")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1372682268]
+position = Vector2(0, -22)
+scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_rvmar")
-frame_progress = 0.47695577
+autoplay = "default"
+
+[node name="hurt" type="Area2D" parent="." unique_id=172035011]
+scale = Vector2(0.3, 0.3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hurt" unique_id=912224776]
+position = Vector2(1.0596383e-05, -404.1932)
+scale = Vector2(0.30000007, 0.30000007)
+shape = SubResource("RectangleShape2D_rvmar")
+
+[node name="vision" type="Area2D" parent="." unique_id=1662736086]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="vision" unique_id=1981695244]
+shape = SubResource("CircleShape2D_mmmqq")
+debug_color = Color(0, 0.6, 0.69803923, 0)
+
+[node name="Timer" type="Timer" parent="." unique_id=1350096935]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1233863770]
+position = Vector2(-0.49999848, 0.1000213)
+scale = Vector2(0.3, 0.3)
+shape = SubResource("RectangleShape2D_mmmqq")
+
+[connection signal="body_entered" from="hurt" to="." method="_on_hurt_body_entered"]
+[connection signal="body_entered" from="vision" to="." method="_on_vision_body_entered"]
