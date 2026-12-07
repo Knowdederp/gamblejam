@@ -154,11 +154,13 @@ shape = SubResource("RectangleShape2D_mmmqq")
 top_level = true
 
 [node name="MuraTurco" type="Sprite2D" parent="muro" unique_id=1948935596]
-position = Vector2(678, 79)
+position = Vector2(681, 152)
+scale = Vector2(1, 2)
 texture = ExtResource("26_ar3w8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="muro" unique_id=904145690]
-position = Vector2(666.00006, -4)
+position = Vector2(669.00006, 69)
+scale = Vector2(1, 2)
 shape = SubResource("RectangleShape2D_t25kc")
 
 [connection signal="body_entered" from="hurt" to="." method="_on_hurt_body_entered"]

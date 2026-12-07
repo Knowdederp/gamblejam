@@ -420,3 +420,10 @@ theme_override_font_sizes/normal_font_size = 240
 text = "AGAIN?"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=776976759]
+offset_left = -520.0
+offset_top = 521.0
+offset_right = 608.0
+offset_bottom = 825.0
+text = "piu scalabile, i turchi devono essere più tosti eo duraturi senza essere invesivi, devo aggiungere tutti i nemici extra che si sommano con i giri in più, devo fare che ad ogni lap il corridoio è sempre più lungo"
