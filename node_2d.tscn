@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://moecik6cy0g2" path="res://images.jpg" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://dcie2jtn1q5xl" path="res://portone.png" id="4_q6r6c"]
 [ext_resource type="Texture2D" uid="uid://com6xqimm3l6o" path="res://inizio.png" id="5_kdubu"]
+[ext_resource type="PackedScene" uid="uid://da5hw30oroftk" path="res://cappello_giallo.tscn" id="6_kdubu"]
 [ext_resource type="Texture2D" uid="uid://dky04fcyyqep4" path="res://muro.png" id="392_c5vm0"]
 [ext_resource type="PackedScene" uid="uid://dycy6yorqrlvx" path="res://gioia.tscn" id="393_nk8lq"]
 
@@ -319,3 +320,6 @@ z_index = -10
 position = Vector2(-480.3775, 110.000015)
 scale = Vector2(0.5003932, 0.49814817)
 texture = ExtResource("4_q6r6c")
+
+[node name="cappello_giallo" parent="." unique_id=1146959627 instance=ExtResource("6_kdubu")]
+position = Vector2(263, 334)
