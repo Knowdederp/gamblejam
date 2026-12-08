@@ -10,9 +10,14 @@ var lap = 1
 var inizio = 0.0
 var margine = 10.0
 
+var inizio_x = 0.0
+var inizio_y = 0.0
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	inizio = gioiapos.position.x
+	inizio_x = gioiapos.position.x
+	inizio_y = gioiapos.position.y
+	inizio = inizio_x
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -22,6 +27,11 @@ func _process(delta: float) -> void:
 		lap += 1
 		inizio = fine
 		colore_barra()
+		gioiapos.position.x = inizio_x
+		gioiapos.position.y = inizio_y
+		
+		inizio = inizio_x
+		
 	var progresso = 1.0 + ((gioiapos.position.x - inizio) / posfinale) * 9.0
 	barra.value = clamp(round(progresso), 1, 10)
 
