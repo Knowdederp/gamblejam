@@ -6,6 +6,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bekt7"]
 size = Vector2(2133, 40)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vlew8"]
+size = Vector2(186, 171)
+
 [node name="Node2D" type="Node2D" unique_id=493834218]
 
 [node name="CharacterBody2D" parent="." unique_id=1107875232 instance=ExtResource("1_37kl0")]
@@ -19,3 +22,9 @@ position = Vector2(302.5, 0)
 shape = SubResource("RectangleShape2D_bekt7")
 
 [node name="CanvasLayer" parent="." unique_id=710602906 instance=ExtResource("2_8uh7m")]
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=779422802]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1038769053]
+position = Vector2(658, 394.5)
+shape = SubResource("RectangleShape2D_vlew8")

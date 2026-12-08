@@ -2,6 +2,60 @@
 
 [ext_resource type="Script" uid="uid://boiy5due7yr0b" path="res://ui.gd" id="1_fyqef"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_27fn8"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0.5982176, 0.24701425, 0.7089309, 0.3019608)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nltto"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0.9411765, 0.18039216, 0.9529412, 0.4)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fyqef"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.3086747, 0.6816149, 0.16112283, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m6e0p"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(4.5724212e-07, 0.5670149, 0.32191595, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+
 [node name="CanvasLayer" type="CanvasLayer" unique_id=710602906]
 script = ExtResource("1_fyqef")
 
@@ -45,6 +99,8 @@ offset_top = 2.0
 offset_right = 378.0
 offset_bottom = 50.0
 theme_override_constants/outline_size = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_27fn8")
+theme_override_styles/fill = SubResource("StyleBoxFlat_nltto")
 max_value = 11.0
 step = 1.0
 value = 10.0
@@ -77,6 +133,8 @@ offset_top = 10.0
 offset_right = 100.0
 offset_bottom = 40.0
 grow_horizontal = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_fyqef")
+theme_override_styles/fill = SubResource("StyleBoxFlat_m6e0p")
 min_value = 1.0
 max_value = 10.0
 value = 1.0
