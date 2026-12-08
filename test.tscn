@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://xinuk8u2i6hr" path="res://ui.tscn" id="2_8uh7m"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bekt7"]
-size = Vector2(1000, 40)
+size = Vector2(2133, 40)
 
 [node name="Node2D" type="Node2D" unique_id=493834218]
 
@@ -15,6 +15,7 @@ position = Vector2(200, 300)
 position = Vector2(200, 500)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=981305819]
+position = Vector2(302.5, 0)
 shape = SubResource("RectangleShape2D_bekt7")
 
 [node name="CanvasLayer" parent="." unique_id=710602906 instance=ExtResource("2_8uh7m")]

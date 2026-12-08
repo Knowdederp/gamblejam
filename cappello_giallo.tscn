@@ -110,6 +110,9 @@ animations = [{
 "speed": 24.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_f0vy2"]
+radius = 1360.004
+
 [node name="cappello_giallo" type="Area2D" unique_id=1146959627]
 scale = Vector2(2, 2)
 script = ExtResource("1_dvlla")
@@ -129,4 +132,11 @@ frame_progress = 0.5856279
 stream = ExtResource("26_f0vy2")
 pitch_scale = 0.7
 
+[node name="vision" type="Area2D" parent="." unique_id=1092964495]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="vision" unique_id=47228973]
+shape = SubResource("CircleShape2D_f0vy2")
+debug_color = Color(0, 0.6, 0.69803923, 0)
+
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_entered" from="vision" to="." method="_on_vision_body_entered"]

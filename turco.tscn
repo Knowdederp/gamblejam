@@ -113,11 +113,15 @@ size = Vector2(1481.4813, 620.5464)
 [sub_resource type="CircleShape2D" id="CircleShape2D_mmmqq"]
 radius = 1360.004
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t25kc"]
+size = Vector2(356.66663, 786.6667)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mmmqq"]
 size = Vector2(455, 611)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_t25kc"]
-size = Vector2(356.66663, 786.6667)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mmmqq"]
+radius = 26.666666
+height = 153.33333
 
 [node name="turco" type="CharacterBody2D" unique_id=1651541680]
 scale = Vector2(0.3, 0.3)
@@ -145,11 +149,6 @@ debug_color = Color(0, 0.6, 0.69803923, 0)
 
 [node name="Timer" type="Timer" parent="." unique_id=1350096935]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1233863770]
-position = Vector2(-0.49999848, 0.1000213)
-scale = Vector2(0.3, 0.3)
-shape = SubResource("RectangleShape2D_mmmqq")
-
 [node name="muro" type="StaticBody2D" parent="." unique_id=309087560]
 top_level = true
 
@@ -163,5 +162,16 @@ position = Vector2(669.00006, 69)
 scale = Vector2(1, 2)
 shape = SubResource("RectangleShape2D_t25kc")
 
+[node name="hit" type="Area2D" parent="." unique_id=1699188991]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hit" unique_id=1233863770]
+position = Vector2(-0.49999848, 0.1000213)
+scale = Vector2(0.3, 0.3)
+shape = SubResource("RectangleShape2D_mmmqq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=451510716]
+shape = SubResource("CapsuleShape2D_mmmqq")
+
 [connection signal="body_entered" from="hurt" to="." method="_on_hurt_body_entered"]
 [connection signal="body_entered" from="vision" to="." method="_on_vision_body_entered"]
+[connection signal="body_entered" from="hit" to="." method="_on_hit_body_entered"]

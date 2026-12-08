@@ -1,18 +1,24 @@
 extends Area2D
-@onready var hurtbox: Area2D = $hurt
 @onready var squash: AudioStreamPlayer = $squash
 var pestato = false
-# Called when the node enters the scene tree for the first time.
+var superato = false
 func _ready() -> void:
 	pass # Replace with function body.
 
+func _physics_process(delta: float) -> void:
+	if superato:
+		get_tree().change_scene_to_file("res://gameover.tscn")
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _on_vision_body_entered(body: Node2D) -> void:
+	if body.name == "gioia":
+		while not superato and not pestato:
+			await get_tree().create_timer(0.01).timeout
+			if body.position.x > position.x:
+				superato = true
 
 
-func _on_hurt_body_entered(body: Node2D) -> void:
+
+func _on_body_entered(body: Node2D) -> void:
 	if body is gioia and not pestato:
 		squash.play()
 		pestato = true

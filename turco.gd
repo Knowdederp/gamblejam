@@ -19,12 +19,19 @@ func _on_vision_body_entered(body: Node2D) -> void:
 func _on_hurt_body_entered(body: Node2D) -> void:
 	if body.name == "gioia":
 		body.velocity = Vector2(0, -500)
-		modulate -= Color(0.0, 0.157, 0.157, 0.0)
+		modulate -= Color(0.0, 0.3, 0.3, 0.0)
 		fermo = true
 		vita_turco -= 1
 		await get_tree().create_timer(1).timeout
 		fermo = false
-		if not vita_turco:
-			#### boom
-			#### bang
-			queue_free()
+
+func _physics_process(delta: float) -> void:
+	if not vita_turco:
+		await get_tree().create_timer(1).timeout
+		#### boom
+		#### bang
+		queue_free()
+
+func _on_hit_body_entered(body: Node2D) -> void:
+	if body.name == "gioia":
+		get_tree().change_scene_to_file("res://gameover.tscn")

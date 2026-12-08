@@ -1,7 +1,7 @@
 extends CharacterBody2D
 class_name gioia
 var danneggiato = false
-const SPEED = 700.0
+const SPEED = 400.0
 const ACCEL = 30
 const FRIZ = 70
 const JUMP_VELOCITY = -700.0

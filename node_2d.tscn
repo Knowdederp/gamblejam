@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ba2ej2xh27st3"]
 
 [ext_resource type="Texture2D" uid="uid://moecik6cy0g2" path="res://images.jpg" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://da5hw30oroftk" path="res://cappello_giallo.tscn" id="4_d21ai"]
 [ext_resource type="Texture2D" uid="uid://dcie2jtn1q5xl" path="res://portone.png" id="4_q6r6c"]
 [ext_resource type="Texture2D" uid="uid://com6xqimm3l6o" path="res://inizio.png" id="5_kdubu"]
 [ext_resource type="PackedScene" uid="uid://cycvkc6s3vpwi" path="res://turco.tscn" id="7_d21ai"]
@@ -205,6 +206,11 @@ position = Vector2(-950, 0)
 rotation = 1.5707964
 shape = SubResource("WorldBoundaryShape2D_rvmar")
 
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=850144524]
+position = Vector2(16875, 0)
+rotation = 4.712389
+shape = SubResource("WorldBoundaryShape2D_mmmqq")
+
 [node name="Muro33" type="Sprite2D" parent="." unique_id=216087191]
 modulate = Color(0.5, 0.5, 0.5, 1)
 z_index = -10
@@ -306,6 +312,7 @@ position = Vector2(-480, 275)
 
 [node name="Camera2D" type="Camera2D" parent="gioia" unique_id=800530566]
 limit_left = -950
+limit_right = 17250
 limit_bottom = 400
 
 [node name="Inizio" type="Sprite2D" parent="." unique_id=2086585687]
@@ -427,3 +434,6 @@ offset_top = 521.0
 offset_right = 608.0
 offset_bottom = 825.0
 text = "piu scalabile, i turchi devono essere più tosti eo duraturi senza essere invesivi, devo aggiungere tutti i nemici extra che si sommano con i giri in più, devo fare che ad ogni lap il corridoio è sempre più lungo"
+
+[node name="cappello_giallo" parent="." unique_id=1146959627 instance=ExtResource("4_d21ai")]
+position = Vector2(360, 360)
