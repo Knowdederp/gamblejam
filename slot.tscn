@@ -25,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://f1l6s3h1u72a" path="res://slot/0022.png" id="22_8tghk"]
 [ext_resource type="Texture2D" uid="uid://cqky1faierhrd" path="res://slot/0023.png" id="23_mg5bk"]
 [ext_resource type="Texture2D" uid="uid://64sphipxp86s" path="res://slot/0024.png" id="24_5ofuf"]
+[ext_resource type="AudioStream" uid="uid://b02lc4af1ub7y" path="res://freesound_community-motorbike-passing-by-28650.mp3" id="26_xq4wl"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_mmmqq"]
 animations = [{
@@ -115,10 +116,21 @@ script = ExtResource("1_wqoju")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1302110343]
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_mmmqq")
-frame_progress = 0.82647043
+autoplay = "default"
+frame_progress = 0.27887887
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1878994499]
 position = Vector2(0, 7.5)
 shape = SubResource("RectangleShape2D_rvmar")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1509992285]
+offset_left = -13338.0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(1, 0, 0, 0.7058824)
+
+[node name="vium" type="AudioStreamPlayer" parent="." unique_id=1150841239]
+stream = ExtResource("26_xq4wl")
+autoplay = true
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
