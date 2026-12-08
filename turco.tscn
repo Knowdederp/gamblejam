@@ -26,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://cxdfcn0qhk068" path="res://turco/0023.png" id="23_uf7kh"]
 [ext_resource type="Texture2D" uid="uid://bw7wulemcurrh" path="res://turco/0024.png" id="24_55g61"]
 [ext_resource type="Texture2D" uid="uid://dp1fx7fuobxyl" path="res://mura_turco.png" id="26_ar3w8"]
+[ext_resource type="AudioStream" uid="uid://ctnpwil654fnk" path="res://gioiadellamiacammina/voce_turco.mp3" id="27_ya1q5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rvmar"]
 animations = [{
@@ -171,6 +172,11 @@ shape = SubResource("RectangleShape2D_mmmqq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=451510716]
 shape = SubResource("CapsuleShape2D_mmmqq")
+
+[node name="voce" type="AudioStreamPlayer" parent="." unique_id=1859601192]
+stream = ExtResource("27_ya1q5")
+volume_db = -10.0
+pitch_scale = 0.4
 
 [connection signal="body_entered" from="hurt" to="." method="_on_hurt_body_entered"]
 [connection signal="body_entered" from="vision" to="." method="_on_vision_body_entered"]

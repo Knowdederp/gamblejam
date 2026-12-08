@@ -8,6 +8,7 @@ func _ready() -> void:
 
 func _on_vision_body_entered(body: Node2D) -> void:
 	if body.name == "gioia":
+		$voce.play()
 		while true:
 			await get_tree().create_timer(0.05).timeout
 			if not fermo:
