@@ -125,7 +125,6 @@ radius = 26.666666
 height = 153.33333
 
 [node name="turco" type="CharacterBody2D" unique_id=1651541680]
-scale = Vector2(0.3, 0.3)
 script = ExtResource("1_qji10")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1372682268]

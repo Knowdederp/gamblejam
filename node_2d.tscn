@@ -4,12 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://moecik6cy0g2" path="res://images.jpg" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://dcie2jtn1q5xl" path="res://portone.png" id="4_q6r6c"]
 [ext_resource type="Texture2D" uid="uid://com6xqimm3l6o" path="res://inizio.png" id="5_kdubu"]
-[ext_resource type="PackedScene" uid="uid://cycvkc6s3vpwi" path="res://turco.tscn" id="7_d21ai"]
-[ext_resource type="Texture2D" uid="uid://dky04fcyyqep4" path="res://muro.png" id="392_c5vm0"]
 [ext_resource type="PackedScene" uid="uid://dycy6yorqrlvx" path="res://gioia.tscn" id="393_nk8lq"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mmmqq"]
-distance = -378.0
+distance = -275.0
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rvmar"]
 
@@ -21,185 +19,10 @@ position = Vector2(2347, -1102)
 scale = Vector2(2.190114, 2.1891892)
 texture = ExtResource("1_wtcfe")
 
-[node name="Muro" type="Sprite2D" parent="." unique_id=1393332210]
-z_index = -10
-position = Vector2(480, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro2" type="Sprite2D" parent="." unique_id=538163744]
-z_index = -10
-position = Vector2(1439, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro3" type="Sprite2D" parent="." unique_id=1376185520]
-z_index = -10
-position = Vector2(2397, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro4" type="Sprite2D" parent="." unique_id=273052226]
-z_index = -10
-position = Vector2(3355, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro5" type="Sprite2D" parent="." unique_id=411091441]
-z_index = -10
-position = Vector2(4313, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro6" type="Sprite2D" parent="." unique_id=1591225747]
-z_index = -10
-position = Vector2(5273, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro7" type="Sprite2D" parent="." unique_id=428834096]
-z_index = -10
-position = Vector2(6231, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro8" type="Sprite2D" parent="." unique_id=560492544]
-z_index = -10
-position = Vector2(7189, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro9" type="Sprite2D" parent="." unique_id=1812232359]
-z_index = -10
-position = Vector2(8147, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro10" type="Sprite2D" parent="." unique_id=1035908157]
-z_index = -10
-position = Vector2(9106, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro11" type="Sprite2D" parent="." unique_id=972781413]
-z_index = -10
-position = Vector2(10064, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro12" type="Sprite2D" parent="." unique_id=172498051]
-z_index = -10
-position = Vector2(11022, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro13" type="Sprite2D" parent="." unique_id=1862166497]
-z_index = -10
-position = Vector2(11980, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro14" type="Sprite2D" parent="." unique_id=2015985557]
-z_index = -10
-position = Vector2(12940, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro15" type="Sprite2D" parent="." unique_id=1956637414]
-z_index = -10
-position = Vector2(13898, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro16" type="Sprite2D" parent="." unique_id=300038049]
-z_index = -10
-position = Vector2(14856, 111)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro17" type="Sprite2D" parent="." unique_id=1415942974]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(480, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro18" type="Sprite2D" parent="." unique_id=834351608]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(1439, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro19" type="Sprite2D" parent="." unique_id=286446801]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(2397, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro20" type="Sprite2D" parent="." unique_id=381469887]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(3355, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro21" type="Sprite2D" parent="." unique_id=1189980425]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(4313, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro22" type="Sprite2D" parent="." unique_id=1275040860]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(5273, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro23" type="Sprite2D" parent="." unique_id=496991192]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(6231, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro24" type="Sprite2D" parent="." unique_id=2005128740]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(7189, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro25" type="Sprite2D" parent="." unique_id=133276016]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(8147, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro26" type="Sprite2D" parent="." unique_id=2087453142]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(9106, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro27" type="Sprite2D" parent="." unique_id=1343279650]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(10064, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro28" type="Sprite2D" parent="." unique_id=310436356]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(11022, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro29" type="Sprite2D" parent="." unique_id=886572975]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(11980, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro30" type="Sprite2D" parent="." unique_id=1128833975]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(12940, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro31" type="Sprite2D" parent="." unique_id=1431472508]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(13898, 650)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro32" type="Sprite2D" parent="." unique_id=1580056]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(14856, 650)
-texture = ExtResource("392_c5vm0")
-
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1042956733]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=633997470]
+position = Vector2(-1, -12)
 shape = SubResource("WorldBoundaryShape2D_mmmqq")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1781956591]
@@ -208,236 +31,115 @@ rotation = 1.5707964
 shape = SubResource("WorldBoundaryShape2D_rvmar")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=850144524]
-position = Vector2(16875, 0)
+position = Vector2(16875, -209)
 rotation = 4.712389
 shape = SubResource("WorldBoundaryShape2D_mmmqq")
 
-[node name="Muro33" type="Sprite2D" parent="." unique_id=216087191]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(480, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro34" type="Sprite2D" parent="." unique_id=1018220272]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(1439, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro35" type="Sprite2D" parent="." unique_id=2007120243]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(2397, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro36" type="Sprite2D" parent="." unique_id=1804076847]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(3355, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro37" type="Sprite2D" parent="." unique_id=89479519]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(4313, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro38" type="Sprite2D" parent="." unique_id=1421873905]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(5273, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro39" type="Sprite2D" parent="." unique_id=354134046]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(6231, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro40" type="Sprite2D" parent="." unique_id=12724603]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(7189, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro41" type="Sprite2D" parent="." unique_id=1106097327]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(8147, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro42" type="Sprite2D" parent="." unique_id=459883573]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(9106, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro43" type="Sprite2D" parent="." unique_id=1659449662]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(10064, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro44" type="Sprite2D" parent="." unique_id=27355220]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(11022, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro45" type="Sprite2D" parent="." unique_id=192019703]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(11980, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro46" type="Sprite2D" parent="." unique_id=1911905882]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(12940, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro47" type="Sprite2D" parent="." unique_id=544035760]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(13898, -429)
-texture = ExtResource("392_c5vm0")
-
-[node name="Muro48" type="Sprite2D" parent="." unique_id=1336975166]
-modulate = Color(0.5, 0.5, 0.5, 1)
-z_index = -10
-position = Vector2(14856, -429)
-texture = ExtResource("392_c5vm0")
-
 [node name="gioia" parent="." unique_id=1107875232 instance=ExtResource("393_nk8lq")]
-position = Vector2(-480, 275)
+position = Vector2(-479.245, 166)
 
 [node name="Camera2D" type="Camera2D" parent="gioia" unique_id=800530566]
 limit_left = -950
 limit_right = 17250
-limit_bottom = 400
+limit_bottom = 300
 
 [node name="Inizio" type="Sprite2D" parent="." unique_id=2086585687]
 modulate = Color(0.7, 0.7, 0.7, 1)
 z_index = -10
-position = Vector2(-480, 650)
+position = Vector2(-482.245, 531)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("5_kdubu")
 
 [node name="Inizio2" type="Sprite2D" parent="." unique_id=1256113394]
 modulate = Color(0.7, 0.7, 0.7, 1)
 z_index = -10
-position = Vector2(-480, -429)
+position = Vector2(-482.245, -548)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("5_kdubu")
 
 [node name="Portone" type="Sprite2D" parent="." unique_id=100297617]
 z_index = -10
-position = Vector2(-480.3775, 110.000015)
+position = Vector2(-482.6225, -8.999985)
 scale = Vector2(0.5003932, 0.49814817)
 texture = ExtResource("4_q6r6c")
-
-[node name="turco" parent="." unique_id=1651541680 instance=ExtResource("7_d21ai")]
-position = Vector2(3000, 163)
-scale = Vector2(1, 1)
-
-[node name="turco2" parent="." unique_id=432141205 instance=ExtResource("7_d21ai")]
-position = Vector2(13000, 140)
-scale = Vector2(1, 1)
-
-[node name="turco3" parent="." unique_id=99586426 instance=ExtResource("7_d21ai")]
-position = Vector2(7967, 178)
-scale = Vector2(1, 1)
-
-[node name="Inizio3" type="Sprite2D" parent="." unique_id=1039829436]
-modulate = Color(0.7, 0.7, 0.7, 1)
-z_index = -10
-position = Vector2(15816, 650)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("5_kdubu")
-
-[node name="Inizio4" type="Sprite2D" parent="." unique_id=1315256555]
-modulate = Color(0.7, 0.7, 0.7, 1)
-z_index = -10
-position = Vector2(15816, -429)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("5_kdubu")
-
-[node name="Portone2" type="Sprite2D" parent="." unique_id=915763163]
-z_index = -10
-position = Vector2(15816, 111)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("4_q6r6c")
-
-[node name="Inizio5" type="Sprite2D" parent="." unique_id=952323233]
-modulate = Color(1, 1, 0, 1)
-z_index = -10
-position = Vector2(16776, 650)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("5_kdubu")
-
-[node name="Inizio6" type="Sprite2D" parent="." unique_id=675349778]
-modulate = Color(1, 1, 0, 1)
-z_index = -10
-position = Vector2(16776, -429)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("5_kdubu")
-
-[node name="Portone3" type="Sprite2D" parent="." unique_id=1822626901]
-modulate = Color(1, 1, 0, 1)
-z_index = -10
-position = Vector2(16776, 111)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("4_q6r6c")
-
-[node name="Inizio7" type="Sprite2D" parent="." unique_id=1028806325]
-modulate = Color(0.7, 0.7, 0.7, 1)
-z_index = -10
-position = Vector2(15816, 650)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("5_kdubu")
-
-[node name="Inizio8" type="Sprite2D" parent="." unique_id=428666569]
-modulate = Color(0.7, 0.7, 0.7, 1)
-z_index = -10
-position = Vector2(15816, -429)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("5_kdubu")
-
-[node name="Portone4" type="Sprite2D" parent="." unique_id=1537161190]
-z_index = -10
-position = Vector2(15816, 111)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("4_q6r6c")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=223532054]
-offset_left = 15336.0
-offset_top = -699.0
-offset_right = 16296.0
-offset_bottom = -159.0
-theme_override_font_sizes/normal_font_size = 240
-text = "EXIT"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1821245026]
-offset_left = 16296.0
-offset_top = -699.0
-offset_right = 17256.0
-offset_bottom = -159.0
-theme_override_font_sizes/normal_font_size = 240
-text = "AGAIN?"
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [node name="Label" type="Label" parent="." unique_id=776976759]
 offset_left = -520.0
 offset_top = 521.0
 offset_right = 608.0
 offset_bottom = 825.0
-text = "piu scalabile, i turchi devono essere più tosti eo duraturi senza essere invesivi, devo aggiungere tutti i nemici extra che si sommano con i giri in più, devo fare che ad ogni lap il corridoio è sempre più lungo"
+text = "ad ogni lap il corridoio è sempre più lungo e devo fixare i proiettili, aggiuggendo anche png di una sedia che oscura lo schermo"
 
 [node name="slot_prob" type="Timer" parent="." unique_id=647786417]
 wait_time = 0.5
 autostart = true
 
+[node name="fine" type="Node2D" parent="." unique_id=180849853]
+position = Vector2(15336, 0)
+
+[node name="Inizio3" type="Sprite2D" parent="fine" unique_id=1039829436]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(480, 532)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Inizio5" type="Sprite2D" parent="fine" unique_id=952323233]
+modulate = Color(1, 1, 0, 1)
+z_index = -10
+position = Vector2(1440, 532)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Inizio6" type="Sprite2D" parent="fine" unique_id=675349778]
+modulate = Color(1, 1, 0, 1)
+z_index = -10
+position = Vector2(1440, -548)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Portone3" type="Sprite2D" parent="fine" unique_id=1822626901]
+modulate = Color(1, 1, 0, 1)
+z_index = -10
+position = Vector2(1440, -8)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_q6r6c")
+
+[node name="Inizio8" type="Sprite2D" parent="fine" unique_id=428666569]
+modulate = Color(0.7, 0.7, 0.7, 1)
+z_index = -10
+position = Vector2(480, -548)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_kdubu")
+
+[node name="Portone4" type="Sprite2D" parent="fine" unique_id=1537161190]
+z_index = -10
+position = Vector2(480, -8)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_q6r6c")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="fine" unique_id=223532054]
+offset_top = -818.0
+offset_right = 960.0
+offset_bottom = -278.0
+theme_override_font_sizes/normal_font_size = 240
+text = "EXIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="fine" unique_id=1821245026]
+offset_left = 960.0
+offset_top = -818.0
+offset_right = 1920.0
+offset_bottom = -278.0
+theme_override_font_sizes/normal_font_size = 240
+text = "AGAIN?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="proiettile_prob" type="Timer" parent="." unique_id=1682015667]
+wait_time = 0.7
+autostart = true
+
 [connection signal="timeout" from="slot_prob" to="." method="_on_slot_prob_timeout"]
+[connection signal="timeout" from="proiettile_prob" to="." method="_on_proiettile_prob_timeout"]

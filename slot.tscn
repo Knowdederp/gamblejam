@@ -117,13 +117,14 @@ script = ExtResource("1_wqoju")
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_mmmqq")
 autoplay = "default"
-frame_progress = 0.27887887
+frame_progress = 0.55054945
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1878994499]
 position = Vector2(0, 7.5)
 shape = SubResource("RectangleShape2D_rvmar")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1509992285]
+z_index = -1
 offset_left = -13338.0
 offset_right = 40.0
 offset_bottom = 40.0

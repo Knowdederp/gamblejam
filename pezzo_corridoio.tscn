@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://deposk42ncpj3"]
+
+[ext_resource type="Texture2D" uid="uid://dky04fcyyqep4" path="res://muro.png" id="1_hqqtt"]
+
+[node name="Node2D" type="Node2D" unique_id=462250237]
+
+[node name="Muro" type="Sprite2D" parent="." unique_id=752960343]
+z_index = -10
+position = Vector2(0, -4)
+scale = Vector2(1.001, 1)
+texture = ExtResource("1_hqqtt")
+
+[node name="Muro17" type="Sprite2D" parent="." unique_id=1542132162]
+modulate = Color(0.5, 0.5, 0.5, 1)
+z_index = -10
+position = Vector2(0, 535)
+scale = Vector2(1.001, 1)
+texture = ExtResource("1_hqqtt")
+
+[node name="Muro33" type="Sprite2D" parent="." unique_id=1295524700]
+modulate = Color(0.5, 0.5, 0.5, 1)
+z_index = -10
+position = Vector2(0, -544)
+scale = Vector2(1.001, 1)
+texture = ExtResource("1_hqqtt")
