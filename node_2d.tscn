@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://ba2ej2xh27st3"]
 
+[ext_resource type="Script" uid="uid://8yni063r6ml3" path="res://main.gd" id="1_rj586"]
 [ext_resource type="Texture2D" uid="uid://moecik6cy0g2" path="res://images.jpg" id="1_wtcfe"]
-[ext_resource type="PackedScene" uid="uid://da5hw30oroftk" path="res://cappello_giallo.tscn" id="4_d21ai"]
 [ext_resource type="Texture2D" uid="uid://dcie2jtn1q5xl" path="res://portone.png" id="4_q6r6c"]
 [ext_resource type="Texture2D" uid="uid://com6xqimm3l6o" path="res://inizio.png" id="5_kdubu"]
 [ext_resource type="PackedScene" uid="uid://cycvkc6s3vpwi" path="res://turco.tscn" id="7_d21ai"]
+[ext_resource type="PackedScene" uid="uid://4qq2u0j6r2c4" path="res://slot.tscn" id="8_rj586"]
 [ext_resource type="Texture2D" uid="uid://dky04fcyyqep4" path="res://muro.png" id="392_c5vm0"]
 [ext_resource type="PackedScene" uid="uid://dycy6yorqrlvx" path="res://gioia.tscn" id="393_nk8lq"]
 
@@ -14,6 +15,7 @@ distance = -378.0
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rvmar"]
 
 [node name="Node2D" type="Node2D" unique_id=1212917966]
+script = ExtResource("1_rj586")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1733143209]
 position = Vector2(2347, -1102)
@@ -435,5 +437,5 @@ offset_right = 608.0
 offset_bottom = 825.0
 text = "piu scalabile, i turchi devono essere più tosti eo duraturi senza essere invesivi, devo aggiungere tutti i nemici extra che si sommano con i giri in più, devo fare che ad ogni lap il corridoio è sempre più lungo"
 
-[node name="cappello_giallo" parent="." unique_id=1146959627 instance=ExtResource("4_d21ai")]
-position = Vector2(360, 360)
+[node name="slot" parent="." unique_id=1695111409 instance=ExtResource("8_rj586")]
+position = Vector2(-42, 279)
