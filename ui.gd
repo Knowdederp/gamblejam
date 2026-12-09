@@ -6,7 +6,7 @@ extends CanvasLayer
 @onready var barra = $progresso/ProgressBar
 var inizio = 0.0
 var margine = 10.0
-
+const distanza_fine_portalap2 = 1350
 var inizio_x = 0.0
 var inizio_y = 0.0
 
@@ -20,7 +20,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	var fine = inizio + g.nodo_fine + margine 
-	if gioiapos.position.x >= fine:
+	if gioiapos.position.x >= fine + distanza_fine_portalap2 and gioiapos.position.y < 0:
 		g.lap += 1
 		inizio = fine
 		colore_barra()

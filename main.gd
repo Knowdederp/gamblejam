@@ -7,6 +7,13 @@ var distacco_turco = 4000
 @onready var gioia = $gioia
 @onready var avviso: AnimatedSprite2D = $gioia/Camera2D/avviso
 func _ready() -> void:
+	difficolta_cappello = g.lap*3 + 3
+	difficolta_slot = round(g.lap * 1.5)
+	difficolta_proiettile = g.lap * 3
+	
+	
+	
+	$proiettile_prob.wait_time = 30 - difficolta_proiettile
 	$fine.position.x += g.lap * distacco_turco
 	g.nodo_fine = $fine.position.x
 	for i in range(0, g.nodo_fine, 960):
@@ -43,8 +50,6 @@ func _on_slot_prob_timeout() -> void:
 
 
 func _on_proiettile_prob_timeout() -> void:
-	var caso = randi_range(1, 20)
-	if difficolta_proiettile >= caso:
 		var scena_proiettile = preload("res://proiettile.tscn").instantiate()
 		scena_proiettile.position.y = gioia.position.y - 7000
 		scena_proiettile.position.x = gioia.position.x + 1500

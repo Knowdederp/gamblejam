@@ -7,7 +7,7 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if superato:
-		pass#get_tree().change_scene_to_file("res://gameover.tscn")
+		get_tree().change_scene_to_file("res://gameover.tscn")
 
 func _on_vision_body_entered(body: Node2D) -> void:
 	if body.name == "gioia":
