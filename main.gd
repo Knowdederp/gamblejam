@@ -1,12 +1,15 @@
 extends Node2D
-@onready var fine: Node2D = $fine
 
 var difficolta_cappello = 1
 var difficolta_slot = 1
-var difficolta_proiettile = 20
+var difficolta_proiettile = 2
 var distacco_turco = 4000
+@onready var gioia = $gioia
+@onready var avviso: AnimatedSprite2D = $gioia/Camera2D/avviso
 func _ready() -> void:
-	for i in range(0, fine.position.x, 960):
+	$fine.position.x += g.lap * distacco_turco
+	g.nodo_fine = $fine.position.x
+	for i in range(0, g.nodo_fine, 960):
 		var scena_pezzo = preload("res://pezzo_corridoio.tscn").instantiate()
 		scena_pezzo.position.x = i + 960 / 2
 		add_child(scena_pezzo)
@@ -18,7 +21,7 @@ func _ready() -> void:
 	
 	
 	
-	for i in range(0, fine.position.x, 300):
+	for i in range(0, g.nodo_fine, 300):
 		var caso = randi_range(1, 20)
 		if difficolta_cappello >= caso:
 			var scena_cappello = preload("res://cappello_giallo.tscn").instantiate()
@@ -35,7 +38,7 @@ func _on_slot_prob_timeout() -> void:
 	var caso = randi_range(1, 20)
 	if difficolta_slot >= caso:
 		var scena_slot = preload("res://slot.tscn").instantiate()
-		scena_slot.position = Vector2($gioia.position.x + 4500, (round($gioia.position.y / 200) * 200))
+		scena_slot.position = Vector2(gioia.position.x + 4500, (round(gioia.position.y / 200) * 200))
 		add_child(scena_slot)
 
 
@@ -43,6 +46,11 @@ func _on_proiettile_prob_timeout() -> void:
 	var caso = randi_range(1, 20)
 	if difficolta_proiettile >= caso:
 		var scena_proiettile = preload("res://proiettile.tscn").instantiate()
-		scena_proiettile.position.y = $gioia.position.y - 500
-		scena_proiettile.position.x = $gioia.position.x
+		scena_proiettile.position.y = gioia.position.y - 7000
+		scena_proiettile.position.x = gioia.position.x + 1500
 		add_child(scena_proiettile)
+		avviso.visible = true
+		avviso.play("default")
+		await get_tree().create_timer(1).timeout
+		avviso.stop()
+		avviso.visible = false

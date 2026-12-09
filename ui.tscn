@@ -57,6 +57,8 @@ corner_radius_bottom_left = 6
 corner_detail = 6
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=710602906]
+offset = Vector2(-960, -540)
+transform = Transform2D(1, 0, 0, 1, -960, -540)
 script = ExtResource("1_fyqef")
 
 [node name="Control" type="Control" parent="." unique_id=2053086776]

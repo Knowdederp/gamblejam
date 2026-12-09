@@ -2,11 +2,8 @@ extends CanvasLayer
 #ao ma se ti ho detto che cè un nodo fatto apposta per questo
 #usalo, che cazzo metti 11 quadrati? 😂😂😂
 #era per l'aura ok 🤫🤫🤫
-
-@onready var gioiapos = get_parent().get_node("CharacterBody2D")
+@onready var gioiapos = get_node("../gioia")
 @onready var barra = $progresso/ProgressBar
-var posfinale = 1000.0
-var lap = 1
 var inizio = 0.0
 var margine = 10.0
 
@@ -22,17 +19,17 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	var fine = inizio + posfinale + margine
+	var fine = inizio + g.nodo_fine + margine 
 	if gioiapos.position.x >= fine:
-		lap += 1
+		g.lap += 1
 		inizio = fine
 		colore_barra()
 		gioiapos.position.x = inizio_x
 		gioiapos.position.y = inizio_y
-		
+		get_tree().change_scene_to_file("res://node_2d.tscn")
 		inizio = inizio_x
 		
-	var progresso = 1.0 + ((gioiapos.position.x - inizio) / posfinale) * 9.0
+	var progresso = 1.0 + ((gioiapos.position.x - inizio) / g.nodo_fine) * 9.0
 	barra.value = clamp(round(progresso), 1, 10)
 
 

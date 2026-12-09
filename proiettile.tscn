@@ -25,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://dao5alvnd36hs" path="res://proiettile/0022.png" id="22_vynm7"]
 [ext_resource type="Texture2D" uid="uid://dup1jusc0oex" path="res://proiettile/0023.png" id="23_x0ydo"]
 [ext_resource type="Texture2D" uid="uid://0v3lb30lq5b5" path="res://proiettile/0024.png" id="24_m0mgi"]
+[ext_resource type="AudioStream" uid="uid://d1un8cwugtefq" path="res://slot/danger-alarm-sound-effect-meme.mp3" id="50_mh31o"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_mmmqq"]
 animations = [{
@@ -103,13 +104,14 @@ animations = [{
 }],
 "loop": 1,
 "name": &"default",
-"speed": 24.0
+"speed": 120.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mmmqq"]
-size = Vector2(588, 124)
+size = Vector2(672.5, 124)
 
 [node name="proiettile" type="Area2D" unique_id=2023910027]
+scale = Vector2(2, 2)
 script = ExtResource("1_6emd2")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2103445693]
@@ -118,9 +120,16 @@ position = Vector2(-62.185, 0)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_mmmqq")
 autoplay = "default"
-frame_progress = 0.067164645
+frame_progress = 0.13448921
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1690729012]
+position = Vector2(-13.75, 0)
 shape = SubResource("RectangleShape2D_mmmqq")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=401489776]
+stream = ExtResource("50_mh31o")
+volume_db = -30.0
+pitch_scale = 1.2
+autoplay = true
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

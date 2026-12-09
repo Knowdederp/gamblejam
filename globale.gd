@@ -3,3 +3,5 @@ extends Node
 #variabili che possiamo mettere dove ci pare e piace, anche in altre scene
 
 var vita = 10
+var nodo_fine : float
+var lap : int = 0

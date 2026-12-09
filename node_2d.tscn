@@ -2,8 +2,33 @@
 
 [ext_resource type="Script" uid="uid://8yni063r6ml3" path="res://main.gd" id="1_rj586"]
 [ext_resource type="Texture2D" uid="uid://moecik6cy0g2" path="res://images.jpg" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://gnt453llykxd" path="res://avviso_proiettile/0001.png" id="4_ebxd8"]
 [ext_resource type="Texture2D" uid="uid://dcie2jtn1q5xl" path="res://portone.png" id="4_q6r6c"]
+[ext_resource type="Texture2D" uid="uid://7dcejysowfjo" path="res://avviso_proiettile/0002.png" id="5_2u7jv"]
 [ext_resource type="Texture2D" uid="uid://com6xqimm3l6o" path="res://inizio.png" id="5_kdubu"]
+[ext_resource type="Texture2D" uid="uid://yl48h880j14t" path="res://avviso_proiettile/0003.png" id="6_24dk6"]
+[ext_resource type="Texture2D" uid="uid://c2e100qmx080m" path="res://avviso_proiettile/0004.png" id="7_mryly"]
+[ext_resource type="Texture2D" uid="uid://6kkxxfkgsi0m" path="res://avviso_proiettile/0005.png" id="8_kq1c5"]
+[ext_resource type="Texture2D" uid="uid://c7incyp6i1o5r" path="res://avviso_proiettile/0006.png" id="9_ornx7"]
+[ext_resource type="Texture2D" uid="uid://2wfpaq45pc64" path="res://avviso_proiettile/0007.png" id="10_cnnru"]
+[ext_resource type="Texture2D" uid="uid://cjdnucls54654" path="res://avviso_proiettile/0008.png" id="11_540hr"]
+[ext_resource type="Texture2D" uid="uid://do8da37twajyj" path="res://avviso_proiettile/0009.png" id="12_6ip5v"]
+[ext_resource type="Texture2D" uid="uid://cgg76fkjfig2p" path="res://avviso_proiettile/0010.png" id="13_q5dlx"]
+[ext_resource type="Texture2D" uid="uid://k8nyti5d8cu6" path="res://avviso_proiettile/0011.png" id="14_c4wnb"]
+[ext_resource type="Texture2D" uid="uid://p3yrhct8bd44" path="res://avviso_proiettile/0012.png" id="15_7plk7"]
+[ext_resource type="Texture2D" uid="uid://c6dsymhrqyi3r" path="res://avviso_proiettile/0013.png" id="16_fbwgr"]
+[ext_resource type="Texture2D" uid="uid://1pmmceepxu2e" path="res://avviso_proiettile/0014.png" id="17_7mj2a"]
+[ext_resource type="Texture2D" uid="uid://dyf0vjl8vj61u" path="res://avviso_proiettile/0015.png" id="18_fshgd"]
+[ext_resource type="Texture2D" uid="uid://dv3uywpe1fflt" path="res://avviso_proiettile/0016.png" id="19_lbrxf"]
+[ext_resource type="Texture2D" uid="uid://darkxj0kdym7s" path="res://avviso_proiettile/0017.png" id="20_xjt7e"]
+[ext_resource type="Texture2D" uid="uid://bvikqirwtu50k" path="res://avviso_proiettile/0018.png" id="21_0xo8l"]
+[ext_resource type="Texture2D" uid="uid://dkp72sjstfl7o" path="res://avviso_proiettile/0019.png" id="22_xfyss"]
+[ext_resource type="Texture2D" uid="uid://bdlgmavuat2hf" path="res://avviso_proiettile/0020.png" id="23_3ngjr"]
+[ext_resource type="Texture2D" uid="uid://biu661vwwgdc8" path="res://avviso_proiettile/0021.png" id="24_qilgh"]
+[ext_resource type="Texture2D" uid="uid://p2ich4kwalaf" path="res://avviso_proiettile/0022.png" id="25_4qosj"]
+[ext_resource type="Texture2D" uid="uid://donx7a2s87l42" path="res://avviso_proiettile/0023.png" id="26_cjlbh"]
+[ext_resource type="Texture2D" uid="uid://j4bdsoabg8hc" path="res://avviso_proiettile/0024.png" id="27_kfelt"]
+[ext_resource type="PackedScene" uid="uid://xinuk8u2i6hr" path="res://ui.tscn" id="30_2u7jv"]
 [ext_resource type="PackedScene" uid="uid://dycy6yorqrlvx" path="res://gioia.tscn" id="393_nk8lq"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mmmqq"]
@@ -11,11 +36,91 @@ distance = -275.0
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rvmar"]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_ytlpd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ebxd8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2u7jv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_24dk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_mryly")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_kq1c5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ornx7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_cnnru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_540hr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_6ip5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_q5dlx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_c4wnb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7plk7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_fbwgr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_7mj2a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_fshgd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_lbrxf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_xjt7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_0xo8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_xfyss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_3ngjr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_qilgh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_4qosj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_cjlbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_kfelt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 24.0
+}]
+
 [node name="Node2D" type="Node2D" unique_id=1212917966]
 script = ExtResource("1_rj586")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1733143209]
-position = Vector2(2347, -1102)
+position = Vector2(2233, -1452)
 scale = Vector2(2.190114, 2.1891892)
 texture = ExtResource("1_wtcfe")
 
@@ -34,14 +139,6 @@ shape = SubResource("WorldBoundaryShape2D_rvmar")
 position = Vector2(16875, -209)
 rotation = 4.712389
 shape = SubResource("WorldBoundaryShape2D_mmmqq")
-
-[node name="gioia" parent="." unique_id=1107875232 instance=ExtResource("393_nk8lq")]
-position = Vector2(-479.245, 166)
-
-[node name="Camera2D" type="Camera2D" parent="gioia" unique_id=800530566]
-limit_left = -950
-limit_right = 17250
-limit_bottom = 300
 
 [node name="Inizio" type="Sprite2D" parent="." unique_id=2086585687]
 modulate = Color(0.7, 0.7, 0.7, 1)
@@ -73,6 +170,14 @@ text = "ad ogni lap il corridoio è sempre più lungo e devo fixare i proiettili
 [node name="slot_prob" type="Timer" parent="." unique_id=647786417]
 wait_time = 0.5
 autostart = true
+
+[node name="proiettile_prob" type="Timer" parent="." unique_id=1682015667]
+wait_time = 5.0
+autostart = true
+
+[node name="CanvasLayer" parent="." unique_id=710602906 instance=ExtResource("30_2u7jv")]
+offset = Vector2(0, 0)
+transform = Transform2D(1, 0, 0, 1, 0, 0)
 
 [node name="fine" type="Node2D" parent="." unique_id=180849853]
 position = Vector2(15336, 0)
@@ -137,9 +242,20 @@ text = "AGAIN?"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="proiettile_prob" type="Timer" parent="." unique_id=1682015667]
-wait_time = 0.7
-autostart = true
+[node name="gioia" parent="." unique_id=1107875232 instance=ExtResource("393_nk8lq")]
+position = Vector2(-480, 190)
+
+[node name="Camera2D" type="Camera2D" parent="gioia" unique_id=800530566]
+limit_left = -952
+limit_right = 17248
+limit_bottom = 480
+
+[node name="avviso" type="AnimatedSprite2D" parent="gioia/Camera2D" unique_id=1985937624]
+visible = false
+position = Vector2(0, -180)
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_ytlpd")
+autoplay = "default"
 
 [connection signal="timeout" from="slot_prob" to="." method="_on_slot_prob_timeout"]
 [connection signal="timeout" from="proiettile_prob" to="." method="_on_proiettile_prob_timeout"]

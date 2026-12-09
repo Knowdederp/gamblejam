@@ -1595,9 +1595,9 @@ script = ExtResource("1_vgbmf")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2102286179]
 scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_bekt7")
-animation = &"fermo"
-frame = 105
-frame_progress = 0.36791885
+animation = &"cammina"
+frame = 102
+frame_progress = 0.4535335
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855796155]
 shape = SubResource("CapsuleShape2D_hd05g")
