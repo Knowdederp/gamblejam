@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dg2jhpmvk2ptq"]
+
+[node name="gameover" type="Node2D" unique_id=965932724]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=672211949]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="retry" type="Button" parent="." unique_id=1158102838]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="quit" type="Button" parent="." unique_id=1025010560]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Label" type="Label" parent="." unique_id=967138668]
+offset_right = 40.0
+offset_bottom = 23.0
