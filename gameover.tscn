@@ -1,8 +1,61 @@
 [gd_scene format=3 uid="uid://dg2jhpmvk2ptq"]
 
-[node name="gameover" type="Node2D" unique_id=575396419]
+[ext_resource type="Texture2D" uid="uid://kgvnbb0wdoj3" path="res://gameover.png" id="1_4nh4k"]
+[ext_resource type="Script" uid="uid://8a0si513dgot" path="res://gameover.gd" id="1_tpdqf"]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1215261021]
-offset_right = 1147.0
-offset_bottom = 653.0
-color = Color(0, 0, 0, 1)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vlew8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8jhjc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bekt7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ncv88"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hdxto"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3c02t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qarp1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8f3k3"]
+
+[node name="gameover" type="Node2D" unique_id=575396419]
+script = ExtResource("1_tpdqf")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1083533852]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("1_4nh4k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="tip" type="Label" parent="." unique_id=1802571361]
+offset_left = 268.0
+offset_top = 477.0
+offset_right = 594.0
+offset_bottom = 500.0
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.17641911, 0.17641908, 0.17641908, 1)
+
+[node name="retry" type="Button" parent="." unique_id=1765421126]
+offset_left = 34.0
+offset_top = 259.0
+offset_right = 312.0
+offset_bottom = 375.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_vlew8")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_8jhjc")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_bekt7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ncv88")
+
+[node name="quit" type="Button" parent="." unique_id=719204277]
+offset_left = 782.0
+offset_top = 257.0
+offset_right = 1052.0
+offset_bottom = 402.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hdxto")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_3c02t")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_qarp1")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8f3k3")
+
+[connection signal="pressed" from="retry" to="." method="_on_retry_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
