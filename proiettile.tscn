@@ -120,7 +120,7 @@ position = Vector2(-62.185, 0)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_mmmqq")
 autoplay = "default"
-frame_progress = 0.13448921
+frame_progress = 0.091945015
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1690729012]
 position = Vector2(-13.75, 0)

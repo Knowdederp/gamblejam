@@ -5,3 +5,4 @@ extends Node
 var vita = 10
 var nodo_fine : float
 var lap : int = 0
+var tip: String

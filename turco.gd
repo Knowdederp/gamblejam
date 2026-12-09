@@ -35,4 +35,5 @@ func _physics_process(delta: float) -> void:
 
 func _on_hit_body_entered(body: Node2D) -> void:
 	if body.name == "gioia":
+		g.tip = "jump on that dude's head or he turns you into kebab"
 		get_tree().change_scene_to_file("res://gameover.tscn")

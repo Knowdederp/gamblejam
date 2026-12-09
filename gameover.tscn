@@ -2,9 +2,18 @@
 
 [node name="gameover" type="Node2D" unique_id=575396419]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1215261021]
-offset_left = -30.0
-offset_top = -27.0
-offset_right = 1968.0
-offset_bottom = 1142.0
-color = Color(0, 0, 0, 1)
+[node name="TextureRect" type="TextureRect" parent="." unique_id=616517672]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=836852521]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="retry" type="Button" parent="." unique_id=813626863]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="quit" type="Button" parent="." unique_id=110146043]
+offset_right = 8.0
+offset_bottom = 8.0
