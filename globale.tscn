@@ -1,6 +1,16 @@
 [gd_scene format=3 uid="uid://7jsjf26q7wky"]
 
-[ext_resource type="Script" uid="uid://cbus5pqvvjynv" path="res://globale.gd" id="1_5cgmw"]
+[sub_resource type="GDScript" id="GDScript_qdy6f"]
+script/source = "extends Node
+#qui si dichiarano tutte le variabili globali
+#variabili che possiamo mettere dove ci pare e piace, anche in altre scene
+
+# gioia è potential man ha 10 vita che non usa mai
+var vita = 10
+var nodo_fine : float
+var lap : int = 0
+var tip: String
+"
 
 [node name="Globale" type="Node" unique_id=1027524336]
-script = ExtResource("1_5cgmw")
+script = SubResource("GDScript_qdy6f")
