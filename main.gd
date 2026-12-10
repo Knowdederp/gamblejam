@@ -2,15 +2,18 @@ extends Node2D
 
 var difficolta_cappello = 1
 var difficolta_slot = 1
-var difficolta_proiettile = 2
+var difficolta_proiettile = 1
+var difficolta_miseria = 1
 var distacco_turco = 4000
 @onready var gioia = $gioia
 @onready var avviso: AnimatedSprite2D = $gioia/Camera2D/avviso
+@onready var miseria: Area2D = $miseria
+
 func _ready() -> void:
 	difficolta_cappello = g.lap*3 + 3
-	difficolta_slot = round(g.lap * 1.5)
-	difficolta_proiettile = g.lap * 3
-	
+	difficolta_slot = round((g.lap+1) * 1.5)
+	difficolta_proiettile = (g.lap+1) * 3
+	difficolta_miseria = g.lap+1 * 2
 	
 	
 	$proiettile_prob.wait_time = 30 - difficolta_proiettile
@@ -39,7 +42,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	miseria.position.x += difficolta_miseria
+	if Input.is_action_just_pressed("sinistra"):
+		miseria.position.x -= 300
 
 func _on_slot_prob_timeout() -> void:
 	var caso = randi_range(1, 20)
@@ -59,3 +64,9 @@ func _on_proiettile_prob_timeout() -> void:
 		await get_tree().create_timer(1).timeout
 		avviso.stop()
 		avviso.visible = false
+
+
+func _on_cattivo_body_entered(body: Node2D) -> void:
+	if body.name == "gioia":
+		g.tip = "just spam left brooo"
+		get_tree().change_scene_to_file("res://gameover.tscn")
