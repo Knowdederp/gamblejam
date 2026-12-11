@@ -4,19 +4,24 @@ var difficolta_cappello = 1
 var difficolta_slot = 1
 var difficolta_proiettile = 1
 var difficolta_miseria = 1
+var difficolta_sedia = 1
 var distacco_turco = 4000
+
 @onready var gioia = $gioia
 @onready var avviso: AnimatedSprite2D = $gioia/Camera2D/avviso
 @onready var miseria: Area2D = $miseria
+@onready var sedia: Sprite2D = $Sedia
 
 func _ready() -> void:
 	difficolta_cappello = g.lap*3 + 3
-	difficolta_slot = round((g.lap+1) * 1.5)
+	difficolta_slot = g.lap * 1.5
 	difficolta_proiettile = (g.lap+1) * 3
-	difficolta_miseria = g.lap+1 * 2
+	difficolta_miseria = g.lap * 2
+	difficolta_sedia = g.lap * 2
 	
-	
+	$ssedia.wait_time -= difficolta_sedia
 	$proiettile_prob.wait_time = 30 - difficolta_proiettile
+	$sottofondo.pitch_scale = 1+(1.2 * g.lap)
 	$fine.position.x += g.lap * distacco_turco
 	g.nodo_fine = $fine.position.x
 	for i in range(0, g.nodo_fine, 960):
@@ -42,9 +47,11 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	sedia.position.x = gioia.position.x
 	miseria.position.x += difficolta_miseria
 	if Input.is_action_just_pressed("sinistra"):
 		miseria.position.x -= 300
+
 
 func _on_slot_prob_timeout() -> void:
 	var caso = randi_range(1, 20)
@@ -70,3 +77,15 @@ func _on_cattivo_body_entered(body: Node2D) -> void:
 	if body.name == "gioia":
 		g.tip = "just spam left brooo"
 		get_tree().change_scene_to_file("res://gameover.tscn")
+
+
+func _on_ssedia_timeout() -> void:
+	$sssedia.play()
+	if sedia.global_position.y > 0:
+		for i in range(360):
+			await get_tree().create_timer(0.001).timeout
+			sedia.global_position.y -= 6
+	else:
+		for i in range(360):
+			await get_tree().create_timer(0.001).timeout
+			sedia.global_position.y += 6

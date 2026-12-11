@@ -149,6 +149,10 @@
 [ext_resource type="Texture2D" uid="uid://06nhkem2oa1t" path="res://gioiadellamiafermo/0118.png" id="148_d2d1y"]
 [ext_resource type="Texture2D" uid="uid://c8uhp8cngsgk0" path="res://gioiadellamiafermo/0119.png" id="149_nv02f"]
 [ext_resource type="Texture2D" uid="uid://cvm65sncq053b" path="res://gioiadellamiafermo/0120.png" id="150_p3obt"]
+[ext_resource type="Texture2D" uid="uid://dxpw0nkorjolc" path="res://sedia.png" id="151_4i6pb"]
+[ext_resource type="AudioStream" uid="uid://ca6qm5wtmv7ie" path="res://ElevenLabs_Joyful_cowboy_exclaiming___Yee_Haw!__with_a_bright_and_cheerful_tone.mp3" id="152_c3urr"]
+[ext_resource type="Texture2D" uid="uid://cv44wna64sfng" path="res://santa vergine maria la madonna in persona.png" id="153_nlac5"]
+[ext_resource type="AudioStream" uid="uid://cm8tyinn0wr84" path="res://Powerup!.mp3" id="154_nlac5"]
 [ext_resource type="PackedScene" uid="uid://dycy6yorqrlvx" path="res://gioia.tscn" id="393_nk8lq"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mmmqq"]
@@ -656,7 +660,6 @@ offset_bottom = 825.0
 text = "ad ogni lap il corridoio è sempre più lungo e devo fixare i proiettili, aggiuggendo anche png di una sedia che oscura lo schermo"
 
 [node name="slot_prob" type="Timer" parent="." unique_id=647786417]
-wait_time = 0.6
 autostart = true
 
 [node name="proiettile_prob" type="Timer" parent="." unique_id=1682015667]
@@ -712,21 +715,21 @@ scale = Vector2(0.5, 0.5)
 texture = ExtResource("4_q6r6c")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="fine" unique_id=223532054]
-offset_top = -818.0
+offset_top = -458.0
 offset_right = 960.0
-offset_bottom = -278.0
-theme_override_font_sizes/normal_font_size = 240
+offset_bottom = 82.0
+theme_override_font_sizes/normal_font_size = 62
 text = "EXIT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="fine" unique_id=1821245026]
 offset_left = 960.0
-offset_top = -818.0
+offset_top = -610.0
 offset_right = 1920.0
-offset_bottom = -278.0
-theme_override_font_sizes/normal_font_size = 240
-text = "AGAIN?"
+offset_bottom = -70.0
+theme_override_font_sizes/normal_font_size = 130
+text = "LET IT RIDE!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -754,7 +757,6 @@ limit_bottom = 480
 
 [node name="avviso" type="AnimatedSprite2D" parent="gioia/Camera2D" unique_id=1985937624]
 visible = false
-position = Vector2(0, -180)
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_ytlpd")
 autoplay = "default"
@@ -774,6 +776,33 @@ autoplay = "default"
 frame = 3
 frame_progress = 0.1230912
 
+[node name="ssedia" type="Timer" parent="." unique_id=1477148505]
+wait_time = 15.0
+autostart = true
+
+[node name="sssedia" type="AudioStreamPlayer" parent="." unique_id=1722403389]
+stream = ExtResource("152_c3urr")
+volume_db = 10.0
+pitch_scale = 1.5
+
+[node name="SantaVergineMariaLaMadonnaInPersona" type="Sprite2D" parent="." unique_id=1991180401]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(791.375, -1086)
+scale = Vector2(0.57606065, 0.48799983)
+texture = ExtResource("153_nlac5")
+
+[node name="Sedia" type="Sprite2D" parent="." unique_id=678064461]
+z_index = 15
+position = Vector2(0, 900)
+scale = Vector2(4, 1)
+texture = ExtResource("151_4i6pb")
+offset = Vector2(0, -1)
+
+[node name="sottofondo" type="AudioStreamPlayer" parent="." unique_id=863750784]
+stream = ExtResource("154_nlac5")
+autoplay = true
+
 [connection signal="timeout" from="slot_prob" to="." method="_on_slot_prob_timeout"]
 [connection signal="timeout" from="proiettile_prob" to="." method="_on_proiettile_prob_timeout"]
 [connection signal="body_entered" from="miseria" to="." method="_on_cattivo_body_entered"]
+[connection signal="timeout" from="ssedia" to="." method="_on_ssedia_timeout"]
