@@ -777,7 +777,7 @@ frame = 3
 frame_progress = 0.1230912
 
 [node name="ssedia" type="Timer" parent="." unique_id=1477148505]
-wait_time = 15.0
+wait_time = 25.0
 autostart = true
 
 [node name="sssedia" type="AudioStreamPlayer" parent="." unique_id=1722403389]
@@ -800,6 +800,7 @@ offset = Vector2(0, -1)
 
 [node name="sottofondo" type="AudioStreamPlayer" parent="." unique_id=863750784]
 stream = ExtResource("154_nlac5")
+volume_db = -4.0
 autoplay = true
 
 [connection signal="timeout" from="slot_prob" to="." method="_on_slot_prob_timeout"]

@@ -14,16 +14,17 @@ var distacco_turco = 4000
 
 func _ready() -> void:
 	difficolta_cappello = g.lap*3 + 3
-	difficolta_slot = g.lap * 1.5
+	difficolta_slot = round(g.lap / 1.5)
 	difficolta_proiettile = (g.lap+1) * 3
-	difficolta_miseria = g.lap * 2
-	difficolta_sedia = g.lap * 2
+	difficolta_miseria = g.lap * 1.65
+	difficolta_sedia = g.lap * 3
 	
 	$ssedia.wait_time -= difficolta_sedia
 	$proiettile_prob.wait_time = 30 - difficolta_proiettile
-	$sottofondo.pitch_scale = 1+(1.2 * g.lap)
+	$sottofondo.pitch_scale = 1+(g.lap * 0.2)
 	$fine.position.x += g.lap * distacco_turco
 	g.nodo_fine = $fine.position.x
+	
 	for i in range(0, g.nodo_fine, 960):
 		var scena_pezzo = preload("res://pezzo_corridoio.tscn").instantiate()
 		scena_pezzo.position.x = i + 960 / 2
@@ -33,8 +34,6 @@ func _ready() -> void:
 			var scena_turco = preload("res://turco.tscn").instantiate()
 			scena_turco.position.x = i
 			add_child(scena_turco)
-	
-	
 	
 	for i in range(0, g.nodo_fine, 300):
 		var caso = randi_range(1, 20)

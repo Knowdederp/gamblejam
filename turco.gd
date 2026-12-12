@@ -12,7 +12,7 @@ func _on_vision_body_entered(body: Node2D) -> void:
 		while true:
 			await get_tree().create_timer(0.05).timeout
 			if not fermo:
-				self.position.x = move_toward(self.position.x, body.global_position.x, 20 / vita_turco)
+				self.position.x = move_toward(self.position.x, body.global_position.x, 15 / vita_turco)
 				self.position.y = move_toward(self.position.y, body.global_position.y+100, 5)
 
 
@@ -23,13 +23,14 @@ func _on_hurt_body_entered(body: Node2D) -> void:
 		modulate -= Color(0.0, 0.3, 0.3, 0.0)
 		fermo = true
 		vita_turco -= 1
-		await get_tree().create_timer(1).timeout
+		await get_tree().create_timer(2).timeout
 		fermo = false
 
 func _physics_process(delta: float) -> void:
 	if not vita_turco:
-		await get_tree().create_timer(1).timeout
-		#### boom
+		$booom.visible = true
+		$booom.play()
+		await get_tree().create_timer(0.4).timeout
 		#### bang
 		queue_free()
 

@@ -27,6 +27,7 @@
 [ext_resource type="Texture2D" uid="uid://bw7wulemcurrh" path="res://turco/0024.png" id="24_55g61"]
 [ext_resource type="Texture2D" uid="uid://dp1fx7fuobxyl" path="res://mura_turco.png" id="26_ar3w8"]
 [ext_resource type="AudioStream" uid="uid://ctnpwil654fnk" path="res://gioiadellamiacammina/voce_turco.mp3" id="27_ya1q5"]
+[ext_resource type="Texture2D" uid="uid://2kpd5aydws60" path="res://exp2.png" id="28_051q5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rvmar"]
 animations = [{
@@ -124,6 +125,126 @@ size = Vector2(455, 611)
 radius = 26.666666
 height = 153.33333
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_qttdk"]
+atlas = ExtResource("28_051q5")
+region = Rect2(0, 0, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0iexf"]
+atlas = ExtResource("28_051q5")
+region = Rect2(62, 0, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k8y5y"]
+atlas = ExtResource("28_051q5")
+region = Rect2(124, 0, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jcl2j"]
+atlas = ExtResource("28_051q5")
+region = Rect2(186, 0, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wg82k"]
+atlas = ExtResource("28_051q5")
+region = Rect2(0, 62, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_btabt"]
+atlas = ExtResource("28_051q5")
+region = Rect2(62, 62, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pmg2"]
+atlas = ExtResource("28_051q5")
+region = Rect2(124, 62, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f54uf"]
+atlas = ExtResource("28_051q5")
+region = Rect2(186, 62, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vulad"]
+atlas = ExtResource("28_051q5")
+region = Rect2(0, 124, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6uij"]
+atlas = ExtResource("28_051q5")
+region = Rect2(62, 124, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0avg"]
+atlas = ExtResource("28_051q5")
+region = Rect2(124, 124, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hm0vg"]
+atlas = ExtResource("28_051q5")
+region = Rect2(186, 124, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgd4p"]
+atlas = ExtResource("28_051q5")
+region = Rect2(0, 186, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l8e3u"]
+atlas = ExtResource("28_051q5")
+region = Rect2(62, 186, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcmis"]
+atlas = ExtResource("28_051q5")
+region = Rect2(124, 186, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_se4qt"]
+atlas = ExtResource("28_051q5")
+region = Rect2(186, 186, 62, 62)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mmmqq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qttdk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0iexf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k8y5y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jcl2j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wg82k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_btabt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5pmg2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f54uf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vulad")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6uij")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0avg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hm0vg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lgd4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l8e3u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcmis")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_se4qt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 24.0
+}]
+
 [node name="turco" type="CharacterBody2D" unique_id=1651541680]
 script = ExtResource("1_qji10")
 
@@ -176,6 +297,13 @@ shape = SubResource("CapsuleShape2D_mmmqq")
 stream = ExtResource("27_ya1q5")
 volume_db = -10.0
 pitch_scale = 0.4
+
+[node name="booom" type="AnimatedSprite2D" parent="." unique_id=791927939]
+visible = false
+position = Vector2(-7.6293945e-06, 0.5000038)
+scale = Vector2(4.7096777, 5.016129)
+sprite_frames = SubResource("SpriteFrames_mmmqq")
+frame_progress = 0.012739484
 
 [connection signal="body_entered" from="hurt" to="." method="_on_hurt_body_entered"]
 [connection signal="body_entered" from="vision" to="." method="_on_vision_body_entered"]
