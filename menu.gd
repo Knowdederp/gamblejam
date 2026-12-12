@@ -12,6 +12,9 @@ func _process(delta: float) -> void:
 
 
 func _on_play_pressed() -> void:
+	$Camera2D.visible = true
+	$Camera2D/VideoStreamPlayer.play()
+	await $Camera2D/VideoStreamPlayer.finished
 	get_tree().change_scene_to_file("res://node_2d.tscn")
 	g.lap = 0
 

@@ -6,11 +6,14 @@ var difficolta_proiettile = 1
 var difficolta_miseria = 1
 var difficolta_sedia = 1
 var distacco_turco = 4000
-
+var carica_sfondo = 0
+var conto = 0
 @onready var gioia = $gioia
 @onready var avviso: AnimatedSprite2D = $gioia/Camera2D/avviso
 @onready var miseria: Area2D = $miseria
 @onready var sedia: Sprite2D = $Sedia
+@onready var freccie: Sprite2D = $"fine/3dRedArrowPng"
+
 
 func _ready() -> void:
 	difficolta_cappello = g.lap*3 + 3
@@ -26,9 +29,9 @@ func _ready() -> void:
 	g.nodo_fine = $fine.position.x
 	
 	for i in range(0, g.nodo_fine, 960):
-		var scena_pezzo = preload("res://pezzo_corridoio.tscn").instantiate()
-		scena_pezzo.position.x = i + 960 / 2
-		add_child(scena_pezzo)
+	#	var scena_pezzo = preload("res://pezzo_corridoio.tscn").instantiate()
+	#	scena_pezzo.position.x = i + 960 / 2
+	#	add_child(scena_pezzo)
 		if i > distacco_turco:
 			distacco_turco += 4000
 			var scena_turco = preload("res://turco.tscn").instantiate()
@@ -46,10 +49,22 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	if gioia.position.x + 2000 > carica_sfondo:
+		carica_sfondo += 960
+		var scena_pezzo = preload("res://pezzo_corridoio.tscn").instantiate()
+		scena_pezzo.position.x = carica_sfondo - 960/2
+		add_child(scena_pezzo)
+	
 	sedia.position.x = gioia.position.x
 	miseria.position.x += difficolta_miseria
 	if Input.is_action_just_pressed("sinistra"):
 		miseria.position.x -= 300
+	
+	if gioia.position.x > g.nodo_fine + 400 and gioia.position.y < -50:
+		get_tree().change_scene_to_file("res://vittoria.tscn")
+	
+	freccie.position.y += sin(conto / 100) * 20
+	conto += 1
 
 
 func _on_slot_prob_timeout() -> void:

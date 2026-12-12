@@ -5,8 +5,8 @@ extends CanvasLayer
 @onready var gioiapos = get_node("../gioia")
 @onready var barra = $progresso/ProgressBar
 var inizio = 0.0
-var margine = 10.0
-const distanza_fine_portalap2 = 1350
+var margine = 10
+const distanza_fine_portalap2 = 1400
 var inizio_x = 0.0
 var inizio_y = 0.0
 

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://xinuk8u2i6hr"]
 
 [ext_resource type="Script" uid="uid://boiy5due7yr0b" path="res://ui.gd" id="1_fyqef"]
+[ext_resource type="FontFile" uid="uid://5sbrn3vayjdu" path="res://Sakyena DEMO.ttf" id="2_m6e0p"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_27fn8"]
 content_margin_left = 2.0
@@ -84,6 +85,8 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -100.0
+offset_bottom = -100.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -107,6 +110,13 @@ max_value = 11.0
 step = 1.0
 value = 10.0
 show_percentage = false
+
+[node name="Label" type="Label" parent="vita/Panel/ProgressBar" unique_id=40670521]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("2_m6e0p")
+text = "health : 11 / 10"
 
 [node name="RichTextLabel" type="RichTextLabel" parent="vita" unique_id=1308119076]
 layout_mode = 0

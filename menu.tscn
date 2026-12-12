@@ -1047,6 +1047,9 @@ animations = [{
 "speed": 48.0
 }]
 
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_t25kc"]
+file = "intro.ogg"
+
 [node name="menu" type="Node2D" unique_id=1071698025]
 script = ExtResource("1_v73jv")
 
@@ -1140,7 +1143,7 @@ offset_bottom = 40.0
 position = Vector2(960, 300)
 sprite_frames = SubResource("SpriteFrames_mmmqq")
 autoplay = "default"
-frame_progress = 0.5309689
+frame_progress = 0.68288434
 
 [node name="quit" type="Button" parent="menu" unique_id=359992234]
 layout_mode = 0
@@ -1163,6 +1166,15 @@ theme_override_fonts/font = ExtResource("3_2jq3m")
 theme_override_font_sizes/font_size = 100
 text = "Cash In"
 flat = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1486399661]
+visible = false
+offset = Vector2(960, 540)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Camera2D" unique_id=1009276040]
+offset_right = 1920.0
+offset_bottom = 1080.0
+stream = SubResource("VideoStreamTheora_t25kc")
 
 [connection signal="pressed" from="settings_back" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="menu/quit" to="." method="_on_quit_pressed"]
