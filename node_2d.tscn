@@ -803,6 +803,16 @@ stream = ExtResource("154_nlac5")
 volume_db = -4.0
 autoplay = true
 
+[node name="Label2" type="Label" parent="." unique_id=362258771]
+offset_left = 654.0
+offset_top = -1308.0
+offset_right = 1736.0
+offset_bottom = -1183.0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0.35593832, 0, 1)
+theme_override_colors/font_outline_color = Color(7.099286e-07, 0.4001078, 4.813075e-07, 1)
+text = "I.G. (IM GREEN)"
+
 [connection signal="timeout" from="slot_prob" to="." method="_on_slot_prob_timeout"]
 [connection signal="timeout" from="proiettile_prob" to="." method="_on_proiettile_prob_timeout"]
 [connection signal="body_entered" from="miseria" to="." method="_on_cattivo_body_entered"]
