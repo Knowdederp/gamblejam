@@ -974,7 +974,9 @@ animations = [{
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1150841369]
 position = Vector2(960, 540)
 sprite_frames = SubResource("SpriteFrames_mmmqq")
-frame_progress = 0.558293
+autoplay = "default"
+frame = 103
+frame_progress = 0.40973297
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=158726637]
 z_index = -3

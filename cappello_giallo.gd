@@ -7,7 +7,7 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if superato:
-		g.tip = "never ever leave yellow hats unsquashed"
+		g.tip = "never ever leave yellow hats un-squashed"
 		get_tree().change_scene_to_file("res://gameover.tscn")
 
 func _on_vision_body_entered(body: Node2D) -> void:

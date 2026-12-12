@@ -16,7 +16,7 @@ func _ready() -> void:
 	difficolta_cappello = g.lap*3 + 3
 	difficolta_slot = round(g.lap / 1.5)
 	difficolta_proiettile = (g.lap+1) * 3
-	difficolta_miseria = g.lap * 1.65
+	difficolta_miseria = g.lap * 1.4
 	difficolta_sedia = g.lap * 3
 	
 	$ssedia.wait_time -= difficolta_sedia

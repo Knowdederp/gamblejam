@@ -1,5 +1,5 @@
 extends Node2D
-
+@onready var settings_back: Button = $settings_back
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -8,7 +8,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	$settings/HSlider/sigh.text = str($settings/HSlider.value)
 
 
 func _on_play_pressed() -> void:
@@ -17,7 +17,14 @@ func _on_play_pressed() -> void:
 
 
 func _on_settings_pressed() -> void:
-	pass # Replace with function body.
+	if $menu.visible:
+		$menu.visible = false
+		$settings.visible = true
+		$settings_back.text = "Back"
+	else:
+		$menu.visible = true
+		$settings.visible = false
+		$settings_back.text = "Settings"
 
 
 func _on_quit_pressed() -> void:

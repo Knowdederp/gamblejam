@@ -613,7 +613,7 @@ animations = [{
 "speed": 120.0
 }]
 
-[node name="Node2D" type="Node2D" unique_id=1212917966]
+[node name="Node2D2" type="Node2D" unique_id=1212917966]
 script = ExtResource("1_rj586")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1733143209]
@@ -802,6 +802,7 @@ offset = Vector2(0, -1)
 stream = ExtResource("154_nlac5")
 volume_db = -4.0
 autoplay = true
+parameters/looping = true
 
 [node name="Label2" type="Label" parent="." unique_id=362258771]
 offset_left = 654.0
