@@ -10,10 +10,10 @@ config_version=5
 
 [application]
 
-config/name="GamblerJam"
+config/name="Turkish Corridor"
 run/main_scene="uid://xsntc8w8thcq"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://bil5iwb60tvyn"
 
 [autoload]
 

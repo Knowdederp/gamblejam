@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://8a0si513dgot" path="res://gameover.gd" id="1_tpdqf"]
 [ext_resource type="Texture2D" uid="uid://kgvnbb0wdoj3" path="res://gameover.png" id="2_eeur3"]
+[ext_resource type="AudioStream" uid="uid://ddw1r21p70kmh" path="res://Ominous Bells of Doom.mp3" id="3_eeur3"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8vatv"]
 
@@ -54,6 +55,12 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_p5hqc")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_114il")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_664pm")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_1ptrw")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1096111643]
+stream = ExtResource("3_eeur3")
+volume_db = 5.0
+pitch_scale = 0.7
+parameters/looping = true
 
 [connection signal="pressed" from="retry" to="." method="_on_retry_pressed"]
 [connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

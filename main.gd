@@ -56,14 +56,14 @@ func _process(delta: float) -> void:
 		add_child(scena_pezzo)
 	
 	sedia.position.x = gioia.position.x
-	miseria.position.x += difficolta_miseria
+	miseria.position.x += difficolta_miseria * delta *120
 	if Input.is_action_just_pressed("sinistra"):
 		miseria.position.x -= 300
 	
 	if gioia.position.x > g.nodo_fine + 400 and gioia.position.y < -50:
 		get_tree().change_scene_to_file("res://vittoria.tscn")
 	
-	freccie.position.y += sin(conto / 100) * 20
+	freccie.position.y += sin(conto / 100) * 5
 	conto += 1
 
 

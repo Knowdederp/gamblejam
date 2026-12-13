@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ddw1r21p70kmh"
+path="res://.godot/imported/Ominous Bells of Doom.mp3-dc023f22e42151c218983d7e1e80f77d.mp3str"
+
+[deps]
+
+source_file="res://Ominous Bells of Doom.mp3"
+dest_files=["res://.godot/imported/Ominous Bells of Doom.mp3-dc023f22e42151c218983d7e1e80f77d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
